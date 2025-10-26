@@ -62,7 +62,7 @@ try:
     fuente_retro_pequeña = pygame.font.Font("assets/fonts/Creepster-Regular.ttf", 20)
     fuente_retro_media = pygame.font.Font("assets/fonts/Creepster-Regular.ttf", 30)
     fuente_retro_grande = pygame.font.Font("assets/fonts/Creepster-Regular.ttf", 40)
-    fuente_retro_titulo = pygame.font.Font("assets/fonts/Creepster-Regular.ttf", 200) # <-- ¡NUEVA FUENTE PARA EL TÍTULO!
+    fuente_retro_titulo = pygame.font.Font("assets/fonts/Creepster-Regular.ttf", 200)
     
 except FileNotFoundError:
     print("Error: No se encontró la fuente retro. Usando la fuente predeterminada de Pygame.")
