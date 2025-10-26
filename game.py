@@ -82,7 +82,7 @@ pygame.display.set_caption("Juego de Columnas - El Juego de las Piezas")
 # --- Y LUEGO CARGA LAS IMÁGENES ---
 # Cargar todos los frames del fondo animado
 frames_fondo = []
-for archivo in sorted(glob.glob("assets/output_dir/frame_*.png")):  # ajusta la ruta si es necesario
+for archivo in sorted(glob.glob("assets/output_dir/frame_*.png")):
     frame = pygame.image.load(archivo).convert() 
     frame = pygame.transform.scale(frame, (ancho_pantalla, altura_pantalla))
     frames_fondo.append(frame)
